@@ -1,0 +1,50 @@
+.sidebar{
+    width: 180px;
+    height: 100vh;
+    padding: 10px 04px;
+box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.shortcut-links{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+}
+.sidelink{
+    display: flex;
+    gap: 10px;
+    padding:2px 10px;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+    cursor: pointer;
+}
+.sidelink img{
+    width: 30px;
+}
+.subscribedlist{
+padding: 18px;
+}
+.subscribedlist h3{
+    color: #5a5a5a;
+    font-size: 13px;
+    font-weight: 500;
+}
+.sublink{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.sublink img{
+    width: 40px;
+    border-radius: 50%;
+}
+.small-sidebar{
+    width: 5%;
+    transition: all 0.3s;
+}
+.small-sidebar p, .small-sidebar h3{
+display: none;
+}

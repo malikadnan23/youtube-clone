@@ -1,0 +1,79 @@
+.video{
+    flex-basis: 69%;
+}
+.video video{
+    width: 100%;
+}
+.video h2{
+    margin-top: 10px;
+    font-size: 22px;
+    font-weight: 600;
+    padding: 0 18px;
+}
+.info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 18px;
+font-size: 14px;
+}
+.pngs img{
+    width: 25px;
+    margin-right: 8px;
+}
+.publisher{
+    display: flex;
+    align-items: center;
+   gap: 9px;
+   margin-top: 10px;
+   padding: 0 18px;
+}
+.publisher img{
+    width: 46px;
+border-radius: 50%;
+}
+.publisher>:nth-child(2){
+    font-size: 14px;
+}
+.publisher button{
+    background-color: red;
+    border: none;
+    outline: none;
+    padding: 8px;
+    border-radius: 10px;
+    color: #fff;
+    cursor: pointer;
+}
+.description{
+    padding: 20px;
+    margin: 20px 10px;
+    border-radius: 10px;
+    background-color: #b1afaf;
+}
+.description p{
+    margin-bottom: 30px;
+    font-size: 13px;
+}
+.comments{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 20px;
+
+}
+.comments img{
+    width: 40px;
+    border-radius: 50%;
+
+}
+.comments .details{
+    display:flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.comments h6{
+    font-size: 12px;
+    font-weight: 500;
+
+
+}
